@@ -2,7 +2,7 @@
 
 Mises à jour automatiques du pack de mods Hyland pour Schedule I.
 
-- `version.txt` : version actuelle du pack (2026.12.20.1216)
+- `version.txt` : version actuelle du pack (2026.12.20.1218)
 - `Hyland.zip` : le pack complet (code source des mods Hyland, lanceur, build.bat)
 
 Le lanceur Hyland lit ces deux fichiers à chaque ouverture et s'installe tout seul quand une nouvelle version est déposée ici.
